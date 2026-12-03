@@ -4,6 +4,18 @@ title: News
 permalink: /news/
 ---
 
+**December 3, 2026**
+
+Our paper "An Epistemic First-Order Modal Logic for Actual Causality", joint work with Daxin Liu, Shakil Khan and Yves Lesperance, has been accepted at AAAI 2027!
+
+**December 3, 2026**
+
+My paper "Generalizing Weighted Model Integration: terms and conditions (and expectations)" has been accepted at AAAI 2027!
+
+**December 3, 2026**
+
+Congrats to Nijesh and Daxin, our paper "A Differentiable Fuzzy Situation Calculus" has been accepted at AAAI 2027!
+
 **November 16, 2026**
 
 Our paper "Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information", joint work with Antonio Miceli Barone and Shay Cohen, has been accepted as a Findings paper at EACL 2027!

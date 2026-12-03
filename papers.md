@@ -27,6 +27,24 @@ V. Belle & L. Chan.
 
 ---
 
+**An Epistemic First-Order Modal Logic for Actual Causality.**
+
+_AAAI, 2027._
+
+D. Liu, S. M. Khan, V. Belle, and Y. Lesperance.
+
+**Generalizing Weighted Model Integration: terms and conditions (and expectations).**
+
+_AAAI, 2027._
+
+V. Belle.
+
+**A Differentiable Fuzzy Situation Calculus.**
+
+_AAAI, 2027._
+
+N. Upreti, D. Liu, and V. Belle.
+
 **Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information.**
 
 _Findings of EACL, 2027._
