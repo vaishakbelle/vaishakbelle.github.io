@@ -4,6 +4,10 @@ title: News
 permalink: /news/
 ---
 
+**December 9, 2026**
+
+The web publication Primary has written up a news article on our neuro-symbolic paper with Marcos, "Visual prototypes and solution caches prevent artificial intelligence reasoning shortcuts": [read it here](https://theprimary.com/ai-tech/2026-12-03/soft-pnet-reasoning-shortcuts).
+
 **December 3, 2026**
 
 Our paper "An Epistemic First-Order Modal Logic for Actual Causality", joint work with Daxin Liu, Shakil Khan and Yves Lesperance, has been accepted at AAAI 2027!
